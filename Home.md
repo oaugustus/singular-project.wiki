@@ -1,1 +1,1 @@
-Welcome to the singular-project wiki!
+Documentação do Singular Framework 
