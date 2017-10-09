@@ -1,1 +1,1 @@
-Welcome to the singular-project wiki!
+Bem vindo à documentação do Singular Project, projeto base do Singular Framework.
